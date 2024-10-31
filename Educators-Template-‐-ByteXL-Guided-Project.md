@@ -1,4 +1,3 @@
-# Educators Template ‐ ByteXL Guided Project
 # Blogify - Community-Centric Blogging Platform
 
 **Blogify** is a modern blogging platform crafted to connect readers and writers on a community-driven platform that emphasizes user engagement, content discoverability, and creative expression. Blogify allows users to register and choose a role—either as a reader, exploring diverse blog content, or as a writer, ready to share insights, build an audience, and grow a personal brand.
