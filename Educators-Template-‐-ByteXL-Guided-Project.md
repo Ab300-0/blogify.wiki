@@ -97,4 +97,4 @@ The hands-on project on **Blogify** is divided into the following tasks:
 
 ## Meet Your Educator
 
-Hi, I'm **Abhishek Rajaram Jagtap**, your instructor for this course. I hold a **Master's degree in Computer Science** and have worked as a Full Stack Java Developer and Trainer at **CodeSchool Technology** for one year. Currently, I am a Technical Trainer at **ByteXL** in Parul University. Outside of teaching, I enjoy movies and love to travel.
+Hi, I'm **Abhishek Rajaram Jagtap**, your instructor for this course. I hold a **Master's degree in Computer Science** and have worked as a Full Stack Java Developer and Trainer at **CodeSchool Technology** for one year. Currently, I am a Technical Trainer at **ByteXL** in Parul University. Outside of teaching, I enjoy reading and love to travel and do workout.
